@@ -4,9 +4,11 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { defineConfig } from 'vite';
 import App from './src/App.jsx';
 import DemoPage from './src/demo/DemoPage.jsx';
+import react from '@vitejs/plugin-react'
 
 export default defineConfig({
-  base: './',
+  base: './Placeholder-website',
+  plugins: [react()],
   build: {
     rolldownOptions: {
       input: [
