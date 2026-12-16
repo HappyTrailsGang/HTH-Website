@@ -1,0 +1,39 @@
+.map-photo {
+  --photo-width: min(17rem, calc(100% - 1.5rem));
+  position: absolute;
+  z-index: 1;
+  width: var(--photo-width);
+  max-height: 13rem;
+  border: 0.25rem solid var(--paper);
+  border-radius: 0.6rem;
+  background: var(--paper);
+  box-shadow: 0 0.3rem 1.25rem rgb(35 56 46 / 28%);
+  object-fit: contain;
+}
+
+.map-dot {
+  position: absolute;
+  z-index: 2;
+  width: 0.875rem;
+  height: 0.875rem;
+  padding: 0;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--forest);
+  box-shadow: 0 0 0 1px var(--forest);
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+}
+
+.map-dot:hover, .map-dot[aria-expanded='true'] {
+  z-index: 3;
+  background: #91402e;
+  transform: translate(-50%, -50%) scale(1.25);
+}
+
+.map-dot:focus-visible {
+  z-index: 3;
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+

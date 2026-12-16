@@ -1,0 +1,12 @@
+.map {
+  position: relative;
+}
+
+.map-background {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.65rem;
+  box-shadow: 0 0 0 1px #c9bcaa;
+  user-select: none;
+}
